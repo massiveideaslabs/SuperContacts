@@ -1,0 +1,760 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05A5A420391FD03040A6596F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 65566F73A6AE6A75F242814C /* PrivacyInfo.xcprivacy */; };
+		05CF48B54253598EA9B3783E /* MeetingContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F2563DEFF3DB83A17295F3 /* MeetingContact.swift */; };
+		16D4DB33EA1915EB5D79C2CC /* ContactDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 596468AC8E0C4CD5DC85C6BE /* ContactDetailView.swift */; };
+		19150FC91FF57F800262D5AC /* SuperContactsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E203B178B4C1EF1A690E6F /* SuperContactsWidget.swift */; };
+		232FAD8B34F82119DDBEF2E4 /* QRCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DF4DC3260A36B36BFCA8B0 /* QRCodeView.swift */; };
+		298A0150E9D627345E8A9E69 /* CSVImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0123E7E131A79B2962B7244B /* CSVImportView.swift */; };
+		2BEE906A954B1008C9ECB4B1 /* SchemaVersions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF0D252E9FACDF1848EA6F0 /* SchemaVersions.swift */; };
+		2C97E73824C55D90BEF39344 /* MeetingContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F2563DEFF3DB83A17295F3 /* MeetingContact.swift */; };
+		30F79E33A6F54A06B8254BE3 /* MeetingContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F2563DEFF3DB83A17295F3 /* MeetingContact.swift */; };
+		3D1E5D01051487A66BECEF57 /* ContactFormWrappers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55D875439323C8BB06EB531 /* ContactFormWrappers.swift */; };
+		45CA6B33999D3C684A072D91 /* LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED648E425BBEFDDCACFC6E3 /* LaunchScreenView.swift */; };
+		45F0D7E449FDED73B3260099 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A57A9DAA8BEA0A1E232AED8F /* Assets.xcassets */; };
+		4868D9B694C4EC9AE76ED634 /* DuplicateDetectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101179639E9DDEAEB1B5366B /* DuplicateDetectionView.swift */; };
+		4A01ED82955968B476B238D1 /* NewContactView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5CDC61407DFF9B485DBF296 /* NewContactView.swift */; };
+		4A953DCA3833D953BBE37321 /* GroupsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250CF1B703696A35955A67E7 /* GroupsListView.swift */; };
+		4CEF38F7C7EDE9D545099C46 /* CallDirectoryHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6BE5D1DF06E4F5D710E3D15 /* CallDirectoryHandler.swift */; };
+		4E1F3DB84031BBC263DD865A /* SpotlightService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A3F6C5483AFCB59A5E25D /* SpotlightService.swift */; };
+		545232BBC5DA348382AD1D0F /* AddMeetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4D3A052D4C7516FFC55A80F /* AddMeetingView.swift */; };
+		59932D07DC8B740005E2C13C /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86E0B454EBBA1C0CD9E1A591 /* FlowLayout.swift */; };
+		5D7331E53DAB946CA6B8AC8F /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622C708F3722F296E1B9CDCF /* OnboardingView.swift */; };
+		64A444CF46E436A7D48EF3DB /* SuperContactsWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B765CF00B02C1EF396723D38 /* SuperContactsWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		67F06BD79D1146146101A044 /* ContactsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24ECACDB45CEF53032FE79F /* ContactsService.swift */; };
+		70376E58C52F08DAC84A0D56 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B871764F6F33149A165BCDE /* ExportService.swift */; };
+		810BC108A38EDE4E03653EDB /* SuperContactsCallDirectory.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E87FBA323A1F01D8BF6284DF /* SuperContactsCallDirectory.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8DD2BDA6E7642F06784A95A1 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA0BD6348C9A6F520BA66B6 /* ReminderService.swift */; };
+		8F25DBDDE840CA96F0A98C3B /* EditContactView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5991086531C8CECAAE378C8 /* EditContactView.swift */; };
+		928C3E5A2A25C01CE8B4AADA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8E898D729D5A21EFA9AAB75 /* SettingsView.swift */; };
+		968B5211B786993D0C7E8B86 /* IntroducedByPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6D105A9A4A9CDD6893212F6 /* IntroducedByPickerView.swift */; };
+		990B7AF48F771B3D1D61CD21 /* ContactGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04269E0B1AB407D3C9BA6C3 /* ContactGroup.swift */; };
+		A171E7EB628CE18599427109 /* ColorExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E6D51E7604202A153F7F7B /* ColorExtensions.swift */; };
+		B27D0DC5661086C4DA48548F /* MeetingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2EED2133E51249CF1C6EAF /* MeetingDetailView.swift */; };
+		B2FA19A55A1666FDCF7433BF /* UntrackedContactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0A4B0CE5E4AFDE0AAD3B7F /* UntrackedContactsView.swift */; };
+		B88A10A75C4F72033E51DCF5 /* AppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC494B20263587E1F8C2C85 /* AppIntents.swift */; };
+		BB121CC521C27022FB60F217 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CFA9FD1A54660F2E55302F /* LocationService.swift */; };
+		C36BF4696444A29F6FD36C04 /* BusinessCardScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 155EEFFB13CB92ECCD896A60 /* BusinessCardScannerView.swift */; };
+		CB0FE7CC9F61A9E9B123A4F3 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20221101362106DF74E4753 /* TimelineView.swift */; };
+		CDC747AFD168B383107A383B /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E2AE6C3B101C9238CE361D /* MapView.swift */; };
+		D51B14594BE721749DE3F25A /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7008277550FC18133862B6C /* HapticManager.swift */; };
+		DB1A7FF6824366481B099E87 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05DA7E478E14990E91CB71F5 /* ContentView.swift */; };
+		E76F1C81C37C05890C23C76B /* ContactsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADA65237854EACAF9CCAA63 /* ContactsListView.swift */; };
+		ECDAECF64E98FC904DFEE10C /* EventMemoryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B697154F756D1615FBA1C36 /* EventMemoryService.swift */; };
+		F37D64A2C595D94070535EF4 /* SuperContactsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08BA7C4CC8BFBB35B284BCE /* SuperContactsApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		810995346BD05882CFB98182 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DEC9F784B65E09C9C7234AE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F37D32C896C8E3F7BD72BF82;
+			remoteInfo = SuperContactsWidget;
+		};
+		DAFC08A95392B5B680BA201B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DEC9F784B65E09C9C7234AE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BABC8BD5CCA38B704743E532;
+			remoteInfo = SuperContactsCallDirectory;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FF14888B862B02A78164D996 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				64A444CF46E436A7D48EF3DB /* SuperContactsWidget.appex in Embed Foundation Extensions */,
+				810BC108A38EDE4E03653EDB /* SuperContactsCallDirectory.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0123E7E131A79B2962B7244B /* CSVImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVImportView.swift; sourceTree = "<group>"; };
+		05DA7E478E14990E91CB71F5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0ADA65237854EACAF9CCAA63 /* ContactsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsListView.swift; sourceTree = "<group>"; };
+		101179639E9DDEAEB1B5366B /* DuplicateDetectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicateDetectionView.swift; sourceTree = "<group>"; };
+		11E6D51E7604202A153F7F7B /* ColorExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtensions.swift; sourceTree = "<group>"; };
+		141B3CF9A44544402A829DA7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		155EEFFB13CB92ECCD896A60 /* BusinessCardScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessCardScannerView.swift; sourceTree = "<group>"; };
+		1B2EED2133E51249CF1C6EAF /* MeetingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingDetailView.swift; sourceTree = "<group>"; };
+		1DE576E491F71CAA8C068DD5 /* SuperContacts.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SuperContacts.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21CFA9FD1A54660F2E55302F /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		250CF1B703696A35955A67E7 /* GroupsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupsListView.swift; sourceTree = "<group>"; };
+		2B697154F756D1615FBA1C36 /* EventMemoryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventMemoryService.swift; sourceTree = "<group>"; };
+		596468AC8E0C4CD5DC85C6BE /* ContactDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactDetailView.swift; sourceTree = "<group>"; };
+		5DA0BD6348C9A6F520BA66B6 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		622C708F3722F296E1B9CDCF /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		65566F73A6AE6A75F242814C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		74F2563DEFF3DB83A17295F3 /* MeetingContact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingContact.swift; sourceTree = "<group>"; };
+		86E0B454EBBA1C0CD9E1A591 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		8B871764F6F33149A165BCDE /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		A4E203B178B4C1EF1A690E6F /* SuperContactsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperContactsWidget.swift; sourceTree = "<group>"; };
+		A57A9DAA8BEA0A1E232AED8F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0A4B0CE5E4AFDE0AAD3B7F /* UntrackedContactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UntrackedContactsView.swift; sourceTree = "<group>"; };
+		ABC494B20263587E1F8C2C85 /* AppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIntents.swift; sourceTree = "<group>"; };
+		B6D105A9A4A9CDD6893212F6 /* IntroducedByPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroducedByPickerView.swift; sourceTree = "<group>"; };
+		B7008277550FC18133862B6C /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		B765CF00B02C1EF396723D38 /* SuperContactsWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SuperContactsWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAF0D252E9FACDF1848EA6F0 /* SchemaVersions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchemaVersions.swift; sourceTree = "<group>"; };
+		BED648E425BBEFDDCACFC6E3 /* LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenView.swift; sourceTree = "<group>"; };
+		C24ECACDB45CEF53032FE79F /* ContactsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsService.swift; sourceTree = "<group>"; };
+		C5CDC61407DFF9B485DBF296 /* NewContactView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewContactView.swift; sourceTree = "<group>"; };
+		C6BE5D1DF06E4F5D710E3D15 /* CallDirectoryHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallDirectoryHandler.swift; sourceTree = "<group>"; };
+		C8E898D729D5A21EFA9AAB75 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CB574C99B2EF8AB656A82B85 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D08BA7C4CC8BFBB35B284BCE /* SuperContactsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperContactsApp.swift; sourceTree = "<group>"; };
+		D5DF4DC3260A36B36BFCA8B0 /* QRCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeView.swift; sourceTree = "<group>"; };
+		D8E2AE6C3B101C9238CE361D /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		E55D875439323C8BB06EB531 /* ContactFormWrappers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactFormWrappers.swift; sourceTree = "<group>"; };
+		E87FBA323A1F01D8BF6284DF /* SuperContactsCallDirectory.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SuperContactsCallDirectory.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F04269E0B1AB407D3C9BA6C3 /* ContactGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactGroup.swift; sourceTree = "<group>"; };
+		F20221101362106DF74E4753 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		F4D3A052D4C7516FFC55A80F /* AddMeetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMeetingView.swift; sourceTree = "<group>"; };
+		F5991086531C8CECAAE378C8 /* EditContactView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditContactView.swift; sourceTree = "<group>"; };
+		F65A3F6C5483AFCB59A5E25D /* SpotlightService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotlightService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		035F9009E0D5121D090DCC95 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				ABC494B20263587E1F8C2C85 /* AppIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		080AE9B4571ED8EA95697076 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				1B2EED2133E51249CF1C6EAF /* MeetingDetailView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		1E7959210E3FFF5F6620EA8A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F04269E0B1AB407D3C9BA6C3 /* ContactGroup.swift */,
+				74F2563DEFF3DB83A17295F3 /* MeetingContact.swift */,
+				BAF0D252E9FACDF1848EA6F0 /* SchemaVersions.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		34FCBE57D65EE301DFA9C620 /* AddMeeting */ = {
+			isa = PBXGroup;
+			children = (
+				F4D3A052D4C7516FFC55A80F /* AddMeetingView.swift */,
+			);
+			path = AddMeeting;
+			sourceTree = "<group>";
+		};
+		3B069B3909F99425E02BFBFB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				155EEFFB13CB92ECCD896A60 /* BusinessCardScannerView.swift */,
+				11E6D51E7604202A153F7F7B /* ColorExtensions.swift */,
+				596468AC8E0C4CD5DC85C6BE /* ContactDetailView.swift */,
+				E55D875439323C8BB06EB531 /* ContactFormWrappers.swift */,
+				0ADA65237854EACAF9CCAA63 /* ContactsListView.swift */,
+				05DA7E478E14990E91CB71F5 /* ContentView.swift */,
+				0123E7E131A79B2962B7244B /* CSVImportView.swift */,
+				101179639E9DDEAEB1B5366B /* DuplicateDetectionView.swift */,
+				F5991086531C8CECAAE378C8 /* EditContactView.swift */,
+				86E0B454EBBA1C0CD9E1A591 /* FlowLayout.swift */,
+				250CF1B703696A35955A67E7 /* GroupsListView.swift */,
+				B6D105A9A4A9CDD6893212F6 /* IntroducedByPickerView.swift */,
+				BED648E425BBEFDDCACFC6E3 /* LaunchScreenView.swift */,
+				C5CDC61407DFF9B485DBF296 /* NewContactView.swift */,
+				622C708F3722F296E1B9CDCF /* OnboardingView.swift */,
+				D5DF4DC3260A36B36BFCA8B0 /* QRCodeView.swift */,
+				C8E898D729D5A21EFA9AAB75 /* SettingsView.swift */,
+				AA0A4B0CE5E4AFDE0AAD3B7F /* UntrackedContactsView.swift */,
+				34FCBE57D65EE301DFA9C620 /* AddMeeting */,
+				080AE9B4571ED8EA95697076 /* Detail */,
+				51A72E9890AC762204222EFC /* Map */,
+				9838D94AD78449958CAD9504 /* Timeline */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		51A72E9890AC762204222EFC /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				D8E2AE6C3B101C9238CE361D /* MapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		5CA942F99DD0515C5B7F8127 = {
+			isa = PBXGroup;
+			children = (
+				9E87D9732E5581D6D5CBEB40 /* SuperContacts */,
+				F820D8B109A58B6583A63B4A /* SuperContactsCallDirectory */,
+				5E5DFB970AB298A587B61D48 /* SuperContactsWidget */,
+				9C2ACD4461067648EFB7CE4E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5E5DFB970AB298A587B61D48 /* SuperContactsWidget */ = {
+			isa = PBXGroup;
+			children = (
+				141B3CF9A44544402A829DA7 /* Info.plist */,
+				A4E203B178B4C1EF1A690E6F /* SuperContactsWidget.swift */,
+			);
+			path = SuperContactsWidget;
+			sourceTree = "<group>";
+		};
+		9838D94AD78449958CAD9504 /* Timeline */ = {
+			isa = PBXGroup;
+			children = (
+				F20221101362106DF74E4753 /* TimelineView.swift */,
+			);
+			path = Timeline;
+			sourceTree = "<group>";
+		};
+		9C2ACD4461067648EFB7CE4E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DE576E491F71CAA8C068DD5 /* SuperContacts.app */,
+				E87FBA323A1F01D8BF6284DF /* SuperContactsCallDirectory.appex */,
+				B765CF00B02C1EF396723D38 /* SuperContactsWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9E87D9732E5581D6D5CBEB40 /* SuperContacts */ = {
+			isa = PBXGroup;
+			children = (
+				A57A9DAA8BEA0A1E232AED8F /* Assets.xcassets */,
+				65566F73A6AE6A75F242814C /* PrivacyInfo.xcprivacy */,
+				D08BA7C4CC8BFBB35B284BCE /* SuperContactsApp.swift */,
+				035F9009E0D5121D090DCC95 /* Intents */,
+				1E7959210E3FFF5F6620EA8A /* Models */,
+				E4D6E102BD1EEC355861DEF7 /* Services */,
+				3B069B3909F99425E02BFBFB /* Views */,
+			);
+			path = SuperContacts;
+			sourceTree = "<group>";
+		};
+		E4D6E102BD1EEC355861DEF7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C24ECACDB45CEF53032FE79F /* ContactsService.swift */,
+				2B697154F756D1615FBA1C36 /* EventMemoryService.swift */,
+				8B871764F6F33149A165BCDE /* ExportService.swift */,
+				B7008277550FC18133862B6C /* HapticManager.swift */,
+				21CFA9FD1A54660F2E55302F /* LocationService.swift */,
+				5DA0BD6348C9A6F520BA66B6 /* ReminderService.swift */,
+				F65A3F6C5483AFCB59A5E25D /* SpotlightService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F820D8B109A58B6583A63B4A /* SuperContactsCallDirectory */ = {
+			isa = PBXGroup;
+			children = (
+				C6BE5D1DF06E4F5D710E3D15 /* CallDirectoryHandler.swift */,
+				CB574C99B2EF8AB656A82B85 /* Info.plist */,
+			);
+			path = SuperContactsCallDirectory;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7C7BA0547D7478CB79DB254B /* SuperContacts */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4BAF8AC22A06AC42C7A3B49 /* Build configuration list for PBXNativeTarget "SuperContacts" */;
+			buildPhases = (
+				1773B0A4135314CD4E98EF99 /* Sources */,
+				289785DDA9432493ABCF50BA /* Resources */,
+				FF14888B862B02A78164D996 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7300E24290F6703A2FA0DF66 /* PBXTargetDependency */,
+				24149561F6DB0CC33FB96F33 /* PBXTargetDependency */,
+			);
+			name = SuperContacts;
+			packageProductDependencies = (
+			);
+			productName = SuperContacts;
+			productReference = 1DE576E491F71CAA8C068DD5 /* SuperContacts.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BABC8BD5CCA38B704743E532 /* SuperContactsCallDirectory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 67910EC72B46F2D62164B18D /* Build configuration list for PBXNativeTarget "SuperContactsCallDirectory" */;
+			buildPhases = (
+				50D06B9DE08C90A99AF37DA7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SuperContactsCallDirectory;
+			packageProductDependencies = (
+			);
+			productName = SuperContactsCallDirectory;
+			productReference = E87FBA323A1F01D8BF6284DF /* SuperContactsCallDirectory.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F37D32C896C8E3F7BD72BF82 /* SuperContactsWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D0B9BDD008F2DB8DE6EEA52 /* Build configuration list for PBXNativeTarget "SuperContactsWidget" */;
+			buildPhases = (
+				1621778CAF97CF555D85483A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SuperContactsWidget;
+			packageProductDependencies = (
+			);
+			productName = SuperContactsWidget;
+			productReference = B765CF00B02C1EF396723D38 /* SuperContactsWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DEC9F784B65E09C9C7234AE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = D4F5B155FD2699B11715E49D /* Build configuration list for PBXProject "SuperContacts" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5CA942F99DD0515C5B7F8127;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7C7BA0547D7478CB79DB254B /* SuperContacts */,
+				BABC8BD5CCA38B704743E532 /* SuperContactsCallDirectory */,
+				F37D32C896C8E3F7BD72BF82 /* SuperContactsWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		289785DDA9432493ABCF50BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45F0D7E449FDED73B3260099 /* Assets.xcassets in Resources */,
+				05A5A420391FD03040A6596F /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1621778CAF97CF555D85483A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C97E73824C55D90BEF39344 /* MeetingContact.swift in Sources */,
+				19150FC91FF57F800262D5AC /* SuperContactsWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1773B0A4135314CD4E98EF99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				545232BBC5DA348382AD1D0F /* AddMeetingView.swift in Sources */,
+				B88A10A75C4F72033E51DCF5 /* AppIntents.swift in Sources */,
+				C36BF4696444A29F6FD36C04 /* BusinessCardScannerView.swift in Sources */,
+				298A0150E9D627345E8A9E69 /* CSVImportView.swift in Sources */,
+				A171E7EB628CE18599427109 /* ColorExtensions.swift in Sources */,
+				16D4DB33EA1915EB5D79C2CC /* ContactDetailView.swift in Sources */,
+				3D1E5D01051487A66BECEF57 /* ContactFormWrappers.swift in Sources */,
+				990B7AF48F771B3D1D61CD21 /* ContactGroup.swift in Sources */,
+				E76F1C81C37C05890C23C76B /* ContactsListView.swift in Sources */,
+				67F06BD79D1146146101A044 /* ContactsService.swift in Sources */,
+				DB1A7FF6824366481B099E87 /* ContentView.swift in Sources */,
+				4868D9B694C4EC9AE76ED634 /* DuplicateDetectionView.swift in Sources */,
+				8F25DBDDE840CA96F0A98C3B /* EditContactView.swift in Sources */,
+				ECDAECF64E98FC904DFEE10C /* EventMemoryService.swift in Sources */,
+				70376E58C52F08DAC84A0D56 /* ExportService.swift in Sources */,
+				59932D07DC8B740005E2C13C /* FlowLayout.swift in Sources */,
+				4A953DCA3833D953BBE37321 /* GroupsListView.swift in Sources */,
+				D51B14594BE721749DE3F25A /* HapticManager.swift in Sources */,
+				968B5211B786993D0C7E8B86 /* IntroducedByPickerView.swift in Sources */,
+				45CA6B33999D3C684A072D91 /* LaunchScreenView.swift in Sources */,
+				BB121CC521C27022FB60F217 /* LocationService.swift in Sources */,
+				CDC747AFD168B383107A383B /* MapView.swift in Sources */,
+				30F79E33A6F54A06B8254BE3 /* MeetingContact.swift in Sources */,
+				B27D0DC5661086C4DA48548F /* MeetingDetailView.swift in Sources */,
+				4A01ED82955968B476B238D1 /* NewContactView.swift in Sources */,
+				5D7331E53DAB946CA6B8AC8F /* OnboardingView.swift in Sources */,
+				232FAD8B34F82119DDBEF2E4 /* QRCodeView.swift in Sources */,
+				8DD2BDA6E7642F06784A95A1 /* ReminderService.swift in Sources */,
+				2BEE906A954B1008C9ECB4B1 /* SchemaVersions.swift in Sources */,
+				928C3E5A2A25C01CE8B4AADA /* SettingsView.swift in Sources */,
+				4E1F3DB84031BBC263DD865A /* SpotlightService.swift in Sources */,
+				F37D64A2C595D94070535EF4 /* SuperContactsApp.swift in Sources */,
+				CB0FE7CC9F61A9E9B123A4F3 /* TimelineView.swift in Sources */,
+				B2FA19A55A1666FDCF7433BF /* UntrackedContactsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50D06B9DE08C90A99AF37DA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4CEF38F7C7EDE9D545099C46 /* CallDirectoryHandler.swift in Sources */,
+				05CF48B54253598EA9B3783E /* MeetingContact.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24149561F6DB0CC33FB96F33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BABC8BD5CCA38B704743E532 /* SuperContactsCallDirectory */;
+			targetProxy = DAFC08A95392B5B680BA201B /* PBXContainerItemProxy */;
+		};
+		7300E24290F6703A2FA0DF66 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F37D32C896C8E3F7BD72BF82 /* SuperContactsWidget */;
+			targetProxy = 810995346BD05882CFB98182 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2E6E01C29BD6B3764DD4912C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Contact Clue";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Contact Clue uses the camera to scan business cards and name tags. Images are processed on-device and never uploaded.";
+				INFOPLIST_KEY_NSContactsUsageDescription = "Contact Clue accesses your contacts to help you track when and where you met people. Your data stays on your device and is never shared.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Contact Clue uses your location to auto-detect the venue when you add a contact. Your location is never stored or shared.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Contact Clue lets you add a photo to your contacts. Photos stay on your device and are never uploaded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		31F0C6BD17AE489D2AD082A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3E71E1D6E85B203A97D47BA9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		466579F09DEC1D5A6F86420E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				INFOPLIST_FILE = SuperContactsCallDirectory/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app.calldirectory;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6CA58FA7D3ABFDFBF7329F30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				INFOPLIST_FILE = SuperContactsWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		74A66D346CAFA6F7E667CDCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				INFOPLIST_FILE = SuperContactsCallDirectory/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app.calldirectory;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		925CFB6B3B1F6398E6E5DDC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Contact Clue";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Contact Clue uses the camera to scan business cards and name tags. Images are processed on-device and never uploaded.";
+				INFOPLIST_KEY_NSContactsUsageDescription = "Contact Clue accesses your contacts to help you track when and where you met people. Your data stays on your device and is never shared.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Contact Clue uses your location to auto-detect the venue when you add a contact. Your location is never stored or shared.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Contact Clue lets you add a photo to your contacts. Photos stay on your device and are never uploaded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1A2942C53972E633E8D3135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2496N5NLXD;
+				INFOPLIST_FILE = SuperContactsWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.supercontacts.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		67910EC72B46F2D62164B18D /* Build configuration list for PBXNativeTarget "SuperContactsCallDirectory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				466579F09DEC1D5A6F86420E /* Debug */,
+				74A66D346CAFA6F7E667CDCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D0B9BDD008F2DB8DE6EEA52 /* Build configuration list for PBXNativeTarget "SuperContactsWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CA58FA7D3ABFDFBF7329F30 /* Debug */,
+				E1A2942C53972E633E8D3135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A4BAF8AC22A06AC42C7A3B49 /* Build configuration list for PBXNativeTarget "SuperContacts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				925CFB6B3B1F6398E6E5DDC4 /* Debug */,
+				2E6E01C29BD6B3764DD4912C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4F5B155FD2699B11715E49D /* Build configuration list for PBXProject "SuperContacts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31F0C6BD17AE489D2AD082A5 /* Debug */,
+				3E71E1D6E85B203A97D47BA9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DEC9F784B65E09C9C7234AE9 /* Project object */;
+}
